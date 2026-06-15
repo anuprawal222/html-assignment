@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+
+<body>
+
+    <h2>Feedback Form</h2>
+
+    <form action="#" method="post">
+
+        <!-- Full Name -->
+
+        <label for="fullname">Full Name:</label>
+        <br>
+
+        <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+            required
+            minlength="3"
+            maxlength="50">
+
+        <br><br>
+
+        <!-- Email -->
+
+        <label for="email">Email Address:</label>
+        <br>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@gmail.com"
+            required>
+
+        <br><br>
+
+        <!-- Rating -->
+
+        <h3>Rating</h3>
+
+        <input
+            type="radio"
+            id="very_satisfied"
+            name="rating"
+            value="Very Satisfied"
+            required>
+
+        <label for="very_satisfied">
+            Very Satisfied
+        </label>
+
+        <br>
+
+        <input
+            type="radio"
+            id="satisfied"
+            name="rating"
+            value="Satisfied">
+
+        <label for="satisfied">
+            Satisfied
+        </label>
+
+        <br>
+
+        <input
+            type="radio"
+            id="neutral"
+            name="rating"
+            value="Neutral">
+
+        <label for="neutral">
+            Neutral
+        </label>
+
+        <br>
+
+        <input
+            type="radio"
+            id="unsatisfied"
+            name="rating"
+            value="Unsatisfied">
+
+        <label for="unsatisfied">
+            Unsatisfied
+        </label>
+
+        <br><br>
+
+        <!-- Interests -->
+
+        <h3>Interests</h3>
+
+        <input
+            type="checkbox"
+            id="web"
+            name="interest"
+            value="Web Development">
+
+        <label for="web">
+            Web Development
+        </label>
+
+        <br>
+
+        <input
+            type="checkbox"
+            id="mobile"
+            name="interest"
+            value="Mobile Development">
+
+        <label for="mobile">
+            Mobile Development
+        </label>
+
+        <br>
+
+        <input
+            type="checkbox"
+            id="ai"
+            name="interest"
+            value="AI & Machine Learning">
+
+        <label for="ai">
+            AI & Machine Learning
+        </label>
+
+        <br><br>
+
+        <!-- Country -->
+
+        <label for="country">
+            Select Your Country:
+        </label>
+
+        <br>
+
+        <select id="country" name="country" required>
+
+            <option value="">
+                --Select Country--
+            </option>
+
+            <option value="Nepal">
+                Nepal
+            </option>
+
+            <option value="India">
+                India
+            </option>
+
+            <option value="Australia">
+                Australia
+            </option>
+
+        </select>
+
+        <br><br>
+
+        <!-- Feedback -->
+
+        <label for="message">
+            Write your feedback here:
+        </label>
+
+        <br>
+
+        <textarea
+            id="message"
+            name="message"
+            rows="6"
+            cols="40"
+            placeholder="Please write your valuable feedback..."
+            required
+            minlength="20"
+            maxlength="500">
+        </textarea>
+
+        <br><br>
+
+        <!-- Submit -->
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <br>
+
+    <a href="index.html">Back to Home</a>
+
+</body>
+
+</html>
